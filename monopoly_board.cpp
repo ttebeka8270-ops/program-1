@@ -163,11 +163,17 @@ public:
     // -------------------------------
     void printFromPlayer(int count) {
         // TODO !:
-        // - Print exactly 'count' nodes starting from playerNode
-        // - Must not infinite loop
-        // - Must handle empty list
-        // - Output must be deterministic and readable
-        cout << "printFromPlayer unwritten" << endl;
+        if (playerNode == nullptr || count <= 0) {
+            cout << "[Board empty]" << endl;
+            return;
+        }
+        Node<T>* curr = playerNode;
+
+        for (int i = 0; i < count; i++) {
+            curr->data.print();
+            curr = curr->nextNode;
+        }
+
     }
 
     // Optional helper: print full board once (one full cycle)
