@@ -145,13 +145,17 @@ public:
     // Core C: Traversal-Based Player Movement
     // -------------------------------
     void movePlayer(int steps) {
-        // TODO:
-        // - Move playerNode forward 'steps' times, node-by-node
-        // - Wrap naturally because list is circular
-        // - Detect and track passing GO:
-        //   increment passGoCount when a move crosses from tail back to head
-        // - Must handle empty list safely
-        cout << "movePlayer unwritten" << endl;
+        if (playerNode == nullptr || steps <= 0) return;
+
+        for (int i = 0; i < steps; i++) {
+            if (playerNode == tailNode) {
+                passGoCount++;
+            }
+            playerNode = playerNode->nextNode;
+        }
+        cout << "Landed on:";
+        playerNode->data.print();
+        // TODO !:
     }
 
     int getPassGoCount() {
