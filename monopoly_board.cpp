@@ -132,13 +132,21 @@ public:
     // Core B: Add Multiple Spaces at Once
     // -------------------------------
     int addMany(vector<T> values) {
-        // TODO:
+        int added = 0;
+        for (const T& v : values) {
+            if (!addSpace(v)){
+            break;
+        }
+        added++;
+    }
+    return added;
+
+        // TODO!:
         // - Add sequentially until full
         // - Stop exactly when you reach MAX_SPACES
         // - Return number successfully added
         // - Do not corrupt pointers if capacity is exceeded
-        cout << "addMany unwritten" << endl;
-        return 0;
+
     }
 
     // -------------------------------
