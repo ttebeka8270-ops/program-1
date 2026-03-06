@@ -14,3 +14,14 @@ I considered using only a head pointer and traversing the list to find the tail 
 Using Git early ensures each major feature (addSpace, printFromPlayer, movePlayer, etc.) can be committed separately and documented clearly.
 
 **Commit(s):** Initial project setup
+### Entry 3
+
+**Date:** 2026-03-03  
+**Entry Type:** Engineering Decision  
+**Task worked on:** DEVLOG restructuring and project organization
+
+**Issue or decision:**  
+I reorganized my DEVLOG entries to better reflect the development order of the project (Core A through Core D). I realized that my earlier entries combined multiple features and did not clearly show incremental progress.
+
+**Final resolution:**  
+I separated Core A, Core B, Core C, and Core D into distinct entries to clearly document reasoning and feature progression. This better represents my development process and aligns with assignment requirements.
