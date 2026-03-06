@@ -268,10 +268,20 @@ int rollDice2to12() {
 }
 
 int main() {
-    srand(static_cast<unsigned>(time(nullptr)));
-
     CircularLinkedList<MonopolySpace> board;
 
+    board.addSpace(MonopolySpace("Go", "None", 0, 0));
+    board.addSpace(MonopolySpace("Mediterranean Ave", "Brown", 60, 2));
+    board.addSpace(Monopolyspace("Baltic Ave", "Brown", 60, 4));
+
+    cout << "Initial board:\n";
+    board.printFromPlayer(5);
+
+    cout << "\nMoving 3 steps...\n";
+    board.movePlayer(3);
+
+    cout << "\nTotal Go passes: " << board.getPassGoCount() << endl;
+    return 0;
     // -------------------------------
     // Board Construction Phase
     // -------------------------------
